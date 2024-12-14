@@ -16,7 +16,7 @@ The app will be developed on the Android platform to maximize accessibility and 
 -	Interactive components like buttons, input fields, and other UI components to enable users to navigate, enter expenses, set budgets, and access different features. 
 -	Implement intuitive navigation with menus, navigation bars, and action buttons so users can quickly access key features.
 ### Back-End: The back-end handles data management, processing, and storage. It will ensure that the application core functionalities, such as budget tracking, user data, and expense history work efficiently. 
--	Store and manage user data efficiently, avoid becoming a bloatware application.
+-	Store and manage user data efficiently by using SQLite as the database foundation.
 -	Implement core logic to handle budget calculations, categorize expenses, and other database functions. 
 -	Optimize performance to ensure quicky response times, even with large amounts of data calculations. 
 
