@@ -10,6 +10,9 @@ Budget Friend is a budgetting application that aims to helping individuals manag
 Many individuals face challenges in managing limited funds, leading to overspending and financial stress. The app will address this issue by providing a simple, user-friendly platform that helps users monitor their spending, expenses, and categories, ultimately promoting better financial habits.
 ## Platform
 The app will be developed on the Android platform to maximize accessibility and affordability, as Android devices are widespread. Additionally, it will be developed on Android SDK due to it being a native development platform. It provides a comprehensive set of tools, libraries, and APIs. 
+Uses Pie (9.0) which works for an estimated 89.6% of Android devices per Android Studio. 
+
+
 ## Front/Back End Support
 ### Front-End: The overall goal of the front end is to deliver an intuitive, easy to use, and responsive user experience that makes budgeting simple and accessible. It aims to enable users to easily navigate, enter expenses, and manage budgets. The design will focus on speed and ease of use to help users effectively monitor their finances and make informed spending decisions.
 - Ensure that the UI is responsive. 
